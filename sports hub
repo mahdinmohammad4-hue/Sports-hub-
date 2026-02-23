@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Sports Hub</h1>
+            <nav>
+                <ul>
+                    <li><a href="#news">News</a></li>
+                    <li><a href="#fixtures">Fixtures</a></li>
+                    <li><a href="#results">Results</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Your One-Stop Sports Update</h2>
+            <p>Get the latest sports news, fixtures, and results all in one place!</p>
+        </div>
+    </section>
+
+    <!-- Sports News -->
+    <section id="news" class="section">
+        <div class="container">
+            <h2>Latest News</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Manchester City Wins Premier League</h3>
+                    <p>Manchester City claimed the title after a thrilling final match of the season.</p>
+                    <a href="#">Read More</a>
+                </div>
+                <div class="card">
+                    <h3>FIFA World Cup 2026 Preparations</h3>
+                    <p>Teams are preparing for the upcoming FIFA World Cup 2026 with rigorous training sessions.</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixtures -->
+    <section id="fixtures" class="section">
+        <div class="container">
+            <h2>Upcoming Fixtures</h2>
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Match</th>
+                    <th>Time</th>
+                </tr>
+                <tr>
+                    <td>Feb 28, 2026</td>
+                    <td>Real Madrid vs Barcelona</td>
+                    <td>8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Mar 2, 2026</td>
+                    <td>Manchester City vs Liverpool</td>
+                    <td>9:00 PM</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="section">
+        <div class="container">
+            <h2>Latest Results</h2>
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Match</th>
+                    <th>Score</th>
+                </tr>
+                <tr>
+                    <td>Feb 22, 2026</td>
+                    <td>Real Madrid vs Atletico Madrid</td>
+                    <td>3 - 1</td>
+                </tr>
+                <tr>
+                    <td>Feb 21, 2026</td>
+                    <td>Manchester City vs Chelsea</td>
+                    <td>2 - 2</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sports Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
